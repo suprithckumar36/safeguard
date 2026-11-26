@@ -76,14 +76,14 @@ const Experience = () => {
             Safeguard team"
           </blockquote>
           <figcaption className="mt-5 flex items-center justify-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
-              SK
-            </div>
-            <div className="text-left">
-              <p className="text-sm font-bold text-foreground">​Suprith C Kumar</p>
-              <p className="text-xs text-muted-foreground">CEO, Main Thing</p>
-            </div>
-          </figcaption>
+  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
+    CC
+  </div>
+  <div className="text-left">
+    <p className="text-sm font-bold text-foreground">Chandrakumar C</p>
+    <p className="text-xs text-muted-foreground">CEO</p>
+  </div>
+</figcaption>
         </figure>
       </div>
     </section>
